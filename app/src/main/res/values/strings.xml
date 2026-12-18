@@ -1,14 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Bluetooth Frenzy</string>
-    <string name="status_loading">Loading Bluetooth devices…</string>
-    <string name="status_bluetooth_off">Turn on Bluetooth to continue</string>
+    <string name="tagline">Choose two paired devices and manage connections using Android.</string>
+    <string name="frontend_title">App interface</string>
+    <string name="backend_title">Bluetooth backend</string>
+    <string name="backend_explanation">This app reads your paired-device list. Android system settings manage speaker connections and simultaneous audio support.</string>
+    <string name="status_loading">Checking Bluetooth…</string>
+    <string name="status_bluetooth_unsupported">This device does not support Bluetooth</string>
+    <string name="status_bluetooth_off">Bluetooth is off. Turn it on and refresh.</string>
     <string name="status_permission">Bluetooth permission is required</string>
-    <string name="paired_speakers">Paired speakers</string>
-    <string name="connect_selected">Connect selected devices</string>
-    <string name="no_paired_devices">No paired Bluetooth devices found</string>
-    <string name="select_two_devices">Select two different paired devices</string>
-    <string name="sync_limitation">Android does not guarantee synchronized output to every Bluetooth speaker. If your phone and speakers support a Dual Audio or Auracast feature, enable it in Android system settings. This app cannot bypass those hardware and system limits.</string>
-    <string name="connecting">Connecting selected devices…</string>
-    <string name="connected">Device profiles requested. Confirm the system Bluetooth output.</string>
+    <string name="permission_explanation">Bluetooth permission lets the app show devices already paired with your phone.</string>
+    <string name="action_grant_permission">Grant permission</string>
+    <string name="paired_devices">Paired Bluetooth devices</string>
+    <string name="first_device">First paired device</string>
+    <string name="second_device">Second paired device</string>
+    <string name="no_devices_placeholder">No paired devices</string>
+    <string name="status_no_paired_devices">No paired Bluetooth devices found</string>
+    <string name="status_pair_devices_first">Pair two devices in Bluetooth settings, then return here.</string>
+    <string name="status_select_different_devices">Choose two different devices.</string>
+    <string name="status_open_settings">Selected %1$s and %2$s. Complete connections in Bluetooth settings.</string>
+    <string name="open_bluetooth_settings">Open Bluetooth settings</string>
+    <string name="refresh_devices">Refresh paired devices</string>
+    <plurals name="status_paired_devices">
+        <item quantity="one">%d paired device</item>
+        <item quantity="other">%d paired devices</item>
+    </plurals>
 </resources>
