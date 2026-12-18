@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth Frenzy</string>
+    <string name="status_loading">Loading Bluetooth devices…</string>
+    <string name="status_bluetooth_off">Turn on Bluetooth to continue</string>
+    <string name="status_permission">Bluetooth permission is required</string>
+    <string name="paired_speakers">Paired speakers</string>
+    <string name="connect_selected">Connect selected devices</string>
+    <string name="no_paired_devices">No paired Bluetooth devices found</string>
+    <string name="select_two_devices">Select two different paired devices</string>
+    <string name="sync_limitation">Android does not guarantee synchronized output to every Bluetooth speaker. If your phone and speakers support a Dual Audio or Auracast feature, enable it in Android system settings. This app cannot bypass those hardware and system limits.</string>
+    <string name="connecting">Connecting selected devices…</string>
+    <string name="connected">Device profiles requested. Confirm the system Bluetooth output.</string>
+</resources>
